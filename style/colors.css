@@ -1,0 +1,33 @@
+:root{
+    --purple-1: #1d071c;
+    --purple-2: #260f25;
+    --purple-3: #351334;
+    --purple-4: #3d193c;
+    --purple-5: #452144;
+    --purple-6: #4f2a4d;
+    --purple-7: #5d375c;
+    --purple-8: #785076;
+    --purple-9: #865e84;
+    --purple-10: #785076;
+    --purple-11: #cfa2cc;
+    --purple-12: #fce6fb;
+  
+    --purple-a1: #fd00e90d;
+    --purple-a2: #fa00ef17;
+    --purple-a3: #fd1ff627;
+    --purple-a4: #fb3cf630;
+    --purple-a5: #fe5afa38;
+    --purple-a6: #fd70f543;
+    --purple-a7: #fd87fa52;
+    --purple-a8: #fda1f96f;
+    --purple-a9: #fdadf97e;
+    --purple-a10: #fda1f96f;
+    --purple-a11: #ffc7fbcc;
+    --purple-a12: #ffe9fefc;
+  
+    --purple-contrast: #fff;
+    --purple-surface: #3b0e3980;
+    --purple-indicator: #865e84;
+    --purple-track: #865e84;
+  }
+  
