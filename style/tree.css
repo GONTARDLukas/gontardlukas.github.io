@@ -1,0 +1,54 @@
+    .tree{
+        position: relative;
+        display: flex;
+        gap: 10%;
+        width: min(1100px, 90%);
+        margin: 200px auto;
+        margin-bottom: 0;
+    }
+    .tree::before{
+        content: "";
+        position: absolute;
+        left: calc(13.33333% - 0.5px);
+        right: calc(13.33333% - 0.5px);
+        top:-80px;
+        height: 1px; /* distance entre l'arbre et le nom */
+        background: var(--purple-11);
+        animation: underline .4s ease 1.6s both;
+    }
+    .node{
+        position: relative;
+        font-size: 20px;
+        display: flex;
+        flex:1;
+        justify-content: center;
+        align-items: center;
+        background: var(--purple-5);
+        padding: 12.5px 20px;
+        border-radius: 5px;
+        border: solid 1px var(--purple-10);
+        flex-direction: column;
+        text-align: center;
+    }
+    .node::before{
+        content: "";
+        position: absolute;
+        left: 50%;
+        top:calc(var(--branch) * -1);
+        bottom: 0;
+        height: var(--branch); /* distance entre l'arbre et le nom */
+        width: 1px;
+        transform-origin: top;
+        background: var(--purple-11);
+        animation: trunc .4s ease 2.2s both;
+    }
+    .node:hover{
+        border: solid 1px var(--purple-11);
+        transform: translateY(3px);
+    }
+    .node:hover::before{
+        top:calc(var(--branch) * -1 - 3px);
+        height: calc(var(--branch) + 3px);
+    }
+    @keyframes underline { from { transform: scaleX(0); } }
+    @keyframes trunc { from { transform: scaleY(0); } }
