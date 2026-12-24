@@ -29,3 +29,21 @@
     .tree::before { visibility: hidden; }
     .node:first-child::before { visibility: hidden; }
 }
+
+
+@media (max-width: 700px) {
+    .demo { flex-direction: column; margin: 32px 16px 0; }
+    .demo > :first-child { 
+        flex: none; 
+        width: 100%; 
+        aspect-ratio: 1; 
+        border-radius:5px 5px 0px 0px;
+        border-right:none;
+
+    }
+    .demo img{
+        border-bottom: solid 1px var(--purple-10);
+
+
+    }
+}
