@@ -1,0 +1,54 @@
+.demo{
+    display: flex;
+    height: 15%;
+    margin: 50px 20% 0 20%;
+    border: solid 1px var(--purple-10);
+    border-radius: 5px;
+    background: var(--purple-2);
+    align-items: center;
+}
+.demo img{
+    object-fit: contain;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 50%;
+    flex: 0 0 33%;          /* 50 % de la carte, fixe */
+    border-right: solid 1px var(--purple-10);
+    border-radius:5px 0px 0px 5px;
+
+    
+}
+.demo-title{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: fit-content;
+    margin: 15px auto;
+    font-size: 25px;
+    color: var(--purple-11)
+    
+}
+.legende{
+    padding: 0 25px 25px 25px;
+    font-size: 17px;
+    text-align: justify;
+}
+.tryit{
+    margin: 0 auto;
+    margin-bottom: 25px;
+    padding: 10px 22px;
+    border-radius: 5px;
+    width: fit-content;
+    background: var(--purple-11);
+    color: var(--purple-1);
+    text-decoration: none;
+}
+.highlight-link{
+    color:var(--purple-12)
+}
+.demo-description{
+    display: flex;
+    flex-direction: column;
+}
+

@@ -10,6 +10,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Gayathri:wght@100;400;700&family=Space+Grotesk:wght@300..700&display=swap');
 * {
+    text-decoration: none;
     color:var(--purple-contrast);
     padding: 0;
     margin: 0;
@@ -29,7 +30,7 @@ body{
     background-color: var(--purple-1);
 }
 
-
+.projects #title::before { display: none; }   /* pas de trait qui descend */
 
 #bg {
     position: fixed;
@@ -38,4 +39,6 @@ body{
     opacity: .10;
     pointer-events: none;
   }
+
+
 

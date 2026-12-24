@@ -43,9 +43,9 @@
 #title::after {
     content: "";
     position: absolute;
-    left: 0;
     bottom: 0;
-    width: 100%;
+    left: 33%;
+    width: 33%;  
     height: 1px;
     background: var(--purple-11);
     animation: underline .4s ease .8s both;
@@ -75,3 +75,8 @@
     to   { clip-path: inset(-60px); opacity: 1; }
 }
 
+#title p {
+    margin-top: 8px;
+    font-size: 18px;
+    color: var(--purple-11);
+}
